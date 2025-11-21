@@ -10,8 +10,7 @@ dependencies:
     sdk: flutter
   cupertino_icons: ^1.0.8
   # 设备信息
-  device_info_plus: ^9.0.0 # 替代旧的 device_info
-  platform_device_id: ^1.0.1
+  device_info_plus: ^9.0.0
   
   # 电池信息
   battery_plus: ^4.0.2
@@ -19,10 +18,24 @@ dependencies:
   # 网络信息
   connectivity_plus: ^4.0.1
   network_info_plus: ^4.0.1
-  wifi_info_flutter: ^2.0.2
   
   # 存储信息
-  disk_space: ^0.2.1
+  path_provider: ^2.1.1
+  
+  # 蓝牙信息
+  flutter_blue_plus: ^1.32.9
+  
+  # 传感器信息
+  sensors_plus: ^4.0.2
+  
+  # 屏幕信息
+  screen_brightness: ^0.2.2+1
+  
+  # 应用信息
+  package_info_plus: ^8.0.2
+  
+  # 权限管理
+  permission_handler: ^11.3.1
   
   # 其他
   intl: ^0.18.0
