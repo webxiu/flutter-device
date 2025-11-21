@@ -1,77 +1,75 @@
 name: flutter_01
-description: "A new Flutter project."
-# The following line prevents the package from being accidentally published to
-# pub.dev using `flutter pub publish`. This is preferred for private packages.
-publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+description: "一个新的Flutter项目"
+# 以下行可防止包意外发布到pub.dev 使用“flutter pub publish”。这是私有包的首选。
+publish_to: 'none' # 如果你想发布到pub.dev，请删除此行
 
-# The following defines the version and build number for your application.
-# A version number is three numbers separated by dots, like 1.2.43
-# followed by an optional build number separated by a +.
-# Both the version and the builder number may be overridden in flutter
-# build by specifying --build-name and --build-number, respectively.
-# In Android, build-name is used as versionName while build-number used as versionCode.
-# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
-# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
-# Read more about iOS versioning at
+# 下面定义了应用程序的版本和内部版本号。
+# 版本号是三个用点分隔的数字，如1.2.43
+# 后面是一个可选的内部版本号，用+分隔。
+# 版本和构建器编号都可能在flutter中被覆盖
+# 通过分别指定--build name和--build number进行构建。
+# 在Android中，内部版本名用作versionName，内部版本号用作versionCode。
+# 有关Android版本控制的更多信息，请访问https://developer.android.com/studio/publish/versioning
+# 在iOS中，内部版本名用作CFBundleShortVersionString，而内部版本号用作CFBundle Version。
+# 有关iOS版本控制的更多信息，请访问
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
-# In Windows, build-name is used as the major, minor, and patch parts
-# of the product and file versions while build-number is used as the build suffix.
+# 在Windows中，内部版本名用作主要、次要和修补程序部分
+# 产品和文件版本，而内部版本号用作内部版本后缀。
 version: 1.0.0+1
 
 environment:
   sdk: ^3.10.0
 
-# Dependencies specify other packages that your package needs in order to work.
-# To automatically upgrade your package dependencies to the latest versions
-# consider running `flutter pub upgrade --major-versions`. Alternatively,
-# dependencies can be manually updated by changing the version numbers below to
-# the latest version available on pub.dev. To see which dependencies have newer
-# versions available, run `flutter pub outdated`.
+# 依赖关系指定您的包工作所需的其他包。
+# 自动将包依赖项升级到最新版本
+# 考虑运行“flutter pub upgrade--主要版本”。或者，
+# 通过将以下版本号更改为，可以手动更新依赖关系
+# pub.dev上提供的最新版本。查看哪些依赖项更新
+# 版本可用，运行“flutter-pub过时”。
 dependencies:
   flutter:
     sdk: flutter
 
-  # The following adds the Cupertino Icons font to your application.
-  # Use with the CupertinoIcons class for iOS style icons.
+  # 下面将Cupertino Icons字体添加到您的应用程序中。
+  # 与iOS风格图标的CupertinoIcons类一起使用。
   cupertino_icons: ^1.0.8
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
 
-  # The "flutter_lints" package below contains a set of recommended lints to
-  # encourage good coding practices. The lint set provided by the package is
-  # activated in the `analysis_options.yaml` file located at the root of your
-  # package. See that file for information about deactivating specific lint
-  # rules and activating additional ones.
+  # 下面的“flutter_lints”包包含一组推荐的lints
+  # 鼓励良好的编码实践。包装提供的棉绒套装是
+  # 在位于您的根目录的`analysis_options.yaml`文件中激活
+  # 包装。有关停用特定lint的信息，请参阅该文件
+  # 规则并激活其他规则。
   flutter_lints: ^6.0.0
 
-# For information on the generic Dart part of this file, see the
-# following page: https://dart.dev/tools/pub/pubspec
+# 有关此文件的通用Dart部分的信息，请参阅
+# 下一页：https://dart.dev/tools/pub/pubspec
 
-# The following section is specific to Flutter packages.
+# 以下部分专门针对Flutter包。
 flutter:
 
-  # The following line ensures that the Material Icons font is
-  # included with your application, so that you can use the icons in
-  # the material Icons class.
+  # 以下行确保“材质图标”字体为
+  # 包含在您的应用程序中，以便您可以使用材质icons类中的图标。
   uses-material-design: true
 
-  # To add assets to your application, add an assets section, like this:
+  # 要向应用程序添加资产，请添加资产部分，如下所示：
   # assets:
   #   - images/a_dot_burr.jpeg
   #   - images/a_dot_ham.jpeg
 
-  # An image asset can refer to one or more resolution-specific "variants", see
+  # 图像资源可以指一个或多个特定于分辨率的“变体”，请参阅
   # https://flutter.dev/to/resolution-aware-images
 
-  # For details regarding adding assets from package dependencies, see
+  # 有关从包依赖项添加资产的详细信息，请参阅
   # https://flutter.dev/to/asset-from-package
 
-  # To add custom fonts to your application, add a fonts section here,
-  # in this "flutter" section. Each entry in this list should have a
-  # "family" key with the font family name, and a "fonts" key with a
-  # list giving the asset and other descriptors for the font. For
+  # 要将自定义字体添加到您的应用程序中，请在此处添加字体部分，
+  # 在这个“颤振”部分。此列表中的每个条目都应该有一个
+  # 带有字体系列名称的“family”键，以及带有字体名称的“fonts”键
+  # 提供字体的资产和其他描述符的列表。对于
   # example:
   # fonts:
   #   - family: Schyler
@@ -85,5 +83,5 @@ flutter:
   #       - asset: fonts/TrajanPro_Bold.ttf
   #         weight: 700
   #
-  # For details regarding fonts from package dependencies,
-  # see https://flutter.dev/to/font-from-package
+  # 关于包依赖关系中字体的详细信息，
+  # 请看https://flutter.dev/to/font-from-package
